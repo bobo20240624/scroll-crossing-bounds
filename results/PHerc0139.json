@@ -1,0 +1,175 @@
+{
+  "box_pairs": 1905,
+  "cells": 108313,
+  "grid": [
+    299,
+    413
+  ],
+  "pairs": 13,
+  "schema": 1,
+  "sha256": {
+    "meta.json": "a73ca0a53b3f7350d9119e43349b6a1423e88496511d46367bec61385d6b6ae9",
+    "x.tif": "3ab134524dc4537791f6efd2ec326468e61e170b9c1799e74148136e29b62634",
+    "y.tif": "de6a40b9e5ca05416a2a1d322d8cef882e3d743216ebfe754eefa28cb0e989a3",
+    "z.tif": "eec2ea34b5acc57685a20c13cd85f057859105022689f2d4865b2cb47a97afc1"
+  },
+  "ticks_per_voxel": 4096,
+  "witnesses": [
+    {
+      "edge": 3,
+      "source": [
+        170,
+        403
+      ],
+      "target": [
+        173,
+        400
+      ],
+      "ticks": 1428
+    },
+    {
+      "edge": 2,
+      "source": [
+        172,
+        400
+      ],
+      "target": [
+        170,
+        402
+      ],
+      "ticks": 1380
+    },
+    {
+      "edge": 1,
+      "source": [
+        170,
+        402
+      ],
+      "target": [
+        173,
+        400
+      ],
+      "ticks": 1271
+    },
+    {
+      "edge": 1,
+      "source": [
+        172,
+        401
+      ],
+      "target": [
+        168,
+        404
+      ],
+      "ticks": 414
+    },
+    {
+      "edge": 3,
+      "source": [
+        172,
+        402
+      ],
+      "target": [
+        168,
+        404
+      ],
+      "ticks": 414
+    },
+    {
+      "edge": 0,
+      "source": [
+        169,
+        405
+      ],
+      "target": [
+        172,
+        403
+      ],
+      "ticks": 367
+    },
+    {
+      "edge": 1,
+      "source": [
+        172,
+        403
+      ],
+      "target": [
+        170,
+        405
+      ],
+      "ticks": 262
+    },
+    {
+      "edge": 0,
+      "source": [
+        172,
+        404
+      ],
+      "target": [
+        170,
+        405
+      ],
+      "ticks": 262
+    },
+    {
+      "edge": 0,
+      "source": [
+        170,
+        404
+      ],
+      "target": [
+        173,
+        401
+      ],
+      "ticks": 245
+    },
+    {
+      "edge": 2,
+      "source": [
+        169,
+        404
+      ],
+      "target": [
+        173,
+        401
+      ],
+      "ticks": 180
+    },
+    {
+      "edge": 1,
+      "source": [
+        170,
+        401
+      ],
+      "target": [
+        172,
+        400
+      ],
+      "ticks": 180
+    },
+    {
+      "edge": 3,
+      "source": [
+        170,
+        404
+      ],
+      "target": [
+        173,
+        400
+      ],
+      "ticks": 129
+    },
+    {
+      "edge": 0,
+      "source": [
+        173,
+        401
+      ],
+      "target": [
+        168,
+        404
+      ],
+      "ticks": 119
+    }
+  ]
+}

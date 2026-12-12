@@ -1,0 +1,18 @@
+{
+  "box_pairs": 0,
+  "cells": 58177,
+  "grid": [
+    336,
+    290
+  ],
+  "pairs": 0,
+  "schema": 1,
+  "sha256": {
+    "meta.json": "2024fdcd4fa00e866bac636c812c827755107aad8d89fe7efe62f14b3ce9214f",
+    "x.tif": "5ed189693bc6587a26e461737b4eb61237aebc4b13d3ac969a7fa1b26ab1fd44",
+    "y.tif": "aaa7a94252fb9c28752b3c869aaaa3cc00c74a145c12c36190afe0ac9e71df01",
+    "z.tif": "26c68006fc23b02739a8dde9e629349fadd8fa2ded734ad859ddb5b0f4b3cf77"
+  },
+  "ticks_per_voxel": 4096,
+  "witnesses": []
+}

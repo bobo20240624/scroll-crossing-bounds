@@ -1,0 +1,67 @@
+{
+  "box_pairs": 201,
+  "cells": 78330,
+  "grid": [
+    238,
+    438
+  ],
+  "pairs": 4,
+  "schema": 1,
+  "sha256": {
+    "meta.json": "d95bd4a59525ad55ac15bcf0203723645a075b4aaf5c988af0644e6852f04338",
+    "x.tif": "b3e15df0c25d7cdbbe3dd62ddde8745650e5262b72135ec2ef46d8159e46c649",
+    "y.tif": "ac90f5517ca39ff2f0f8562963b93a89022822d2ffa84668e86274a22f5c89ba",
+    "z.tif": "1c00ad6d9f899128e54fa42bdf4268a31cf539c972312320acd6c3b7812ee411"
+  },
+  "ticks_per_voxel": 4096,
+  "witnesses": [
+    {
+      "edge": 1,
+      "source": [
+        156,
+        235
+      ],
+      "target": [
+        156,
+        243
+      ],
+      "ticks": 38
+    },
+    {
+      "edge": 2,
+      "source": [
+        156,
+        236
+      ],
+      "target": [
+        156,
+        243
+      ],
+      "ticks": 38
+    },
+    {
+      "edge": 0,
+      "source": [
+        157,
+        235
+      ],
+      "target": [
+        156,
+        243
+      ],
+      "ticks": 38
+    },
+    {
+      "edge": 0,
+      "source": [
+        157,
+        236
+      ],
+      "target": [
+        156,
+        243
+      ],
+      "ticks": 38
+    }
+  ]
+}
